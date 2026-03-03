@@ -1,0 +1,37 @@
+.tarea-container {
+  margin-top: 2rem;
+}
+
+.tarea-input {
+  display: flex;
+  gap: 1rem;
+}
+
+.tarea-input input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: white;
+}
+
+.tarea-item {
+  background: #1e293b;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.tarea-item:hover {
+  transform: translateY(-2px);
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
